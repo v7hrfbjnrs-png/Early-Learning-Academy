@@ -1,0 +1,51 @@
+**Example Code:**
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Early Learning Academy</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: blue; color: white; padding: 20px; text-align: center; }
+        section { padding: 20px; }
+        .hero { background: yellow; text-align: center; padding: 50px 20px; }
+        .hero button { background: blue; color: white; padding: 10px 20px; border: none; cursor: pointer; }
+        footer { background: blue; color: white; text-align: center; padding: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Early Learning Academy</h1>
+    </header>
+    <section class="hero">
+        <h2>Academy Education At Home</h2>
+        <button>Learn More</button>
+    </section>
+    <section>
+        <h2>Testimonials</h2>
+        <p>“Best decision for our family!” – Parent A</p>
+        <p>“Exceptional teaching and support!” – Parent B</p>
+    </section>
+    <section>
+        <h2>Services</h2>
+        <ul>
+            <li>Custom Curriculum Development</li>
+            <li>Online Tutoring Sessions</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Resources</h2>
+        <p>Downloadable materials and useful links.</p>
+    </section>
+    <section>
+        <h2>Consultation</h2>
+        <p>Contact us to schedule a personalized consultation.</p>
+    </section>
+    <footer>
+        <p>Contact: <a href="mailto:jenny.matthews@live.com">jenny.matthews@live.com</a></p>
+    </footer>
+</body>
+</html>
+```
